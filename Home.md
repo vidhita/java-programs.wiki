@@ -1,8 +1,13 @@
-Welcome to the java-programs wiki!
+> ## Welcome to the java-programs wiki!
 
-I will be sharing java programs. This site is to guide students with their assignments. If you are looking out for some support related to Java program, reach out to me.
+> The purpose of this site is to guide students with their assignments. I have shared some of the java programs. 
+
+> _**If you need some support related to Java program, reach out to me.**_
+
+***
 
 Details for uploaded **Java Programs**.
+
 1.  **Gandolf.java**
 Gandalf used nothing but a simple letter substitution scheme, and further, that it is its own inverse the same operation scrambles the message as unscrambles it.
 This operation is performed by replacing vowels in the sequence 'a' 'i' 'y' 'e' 'o' 'u' with the vowel three advanced, cyclicly, while preserving case (i.e., lower or upper).
